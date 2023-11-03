@@ -24,8 +24,8 @@ Follow these steps to start using the TyDrone application with your Tello drone:
 Accurate control of the Tello drone is achieved by aligning the virtual model with the drone's physical position:
 
 1. **Orientation Check:** Initially, observe both the physical Tello drone and its 3D model in the virtual environment to ensure they face the same direction.
-2. **Calibrate Start:** If the orientations do not match, tap the 'Calibrate' toggle button to begin the alignment process.
-3. **Calibrate Confirm:** Maneuver the virtual model to align with the Tello's actual orientation. Once aligned, tap the 'Calibrate' toggle button again to lock in the calibration.
+2. **Calibrate Start:** If the orientations do not match, tap the 'Calibrate' switch to begin the alignment process.
+3. **Calibrate Confirm:** Maneuver the virtual model to align with the Tello's actual orientation. Once aligned, tap the 'Calibrate' switch again to lock in the calibration.
 
 <details>
 <summary>View Calibration Procedure</summary>
