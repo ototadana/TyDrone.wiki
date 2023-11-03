@@ -18,6 +18,27 @@ Follow these steps to start using the TyDrone application with your Tello drone:
 2. **Don the Headset:** Put on your Mixed Reality headset.
 3. **Connect to Tello via WiFi on the MR Device:** Open your MR device's WiFi settings and connect to your Tello drone's network.
 4. **Launch the TyDrone Application:** Navigate through the MR device's menu to find and start the TyDrone app.
+5. **Virtual Cockpit Displayed:** Upon launching, the TyDrone application will display a virtual cockpit.
+
+![Virtual Cockpit](https://github.com/ototadana/TyDrone/assets/4137885/381d61e2-363f-4533-8049-1be5e1071612)
+
+The virtual cockpit in the TyDrone application is equipped with two switch panels, one on each side, and a 3D model for operating the actual Tello drone in the real world.
+
+### Right Switch Panel
+![switch-board-right](https://github.com/ototadana/TyDrone/assets/4137885/887b383b-7253-4c5c-87b0-465e62255f71)
+
+- **Takeoff** and **Land** Buttons: To initiate takeoff or landing sequences.
+- **FPV** Switch: To engage the first-person view for immersive control.
+- **Monitor** Switch: This switch toggles the position of the display monitor showing the live video feed from the Tello drone.
+- **Calibrate** Switch: For adjusting the drone's orientation to match the virtual model.
+- Battery Indicator: To check the remaining battery life of the Tello drone.
+
+### Left Switch Panel
+![switch-board-left](https://github.com/ototadana/TyDrone/assets/4137885/8e862ac7-efbd-44da-9d7b-7d545f9f42e2)
+
+- **Fast** Switch: To enable quicker movements and responses from the drone.
+- **Simple** Switch: Engage this switch to streamline the virtual cockpit's display for a more simplified interface.
+- **Recording** Switch: To start and stop recording the footage captured by Tello’s onboard camera.
 
 # 3. Calibration
 
