@@ -1,4 +1,4 @@
-# Important Notice: Disclaimer of Warranty
+### Important Notice: Disclaimer of Warranty
 This software is available for all users to freely utilize; however, there is no guarantee provided regarding its use. In the event that any inconvenience or damage arises from the use of this software—such as if a drone behaves unpredictably and causes damage, or if the drone itself malfunctions—the developers cannot be held responsible. Please acknowledge and accept these risks when using this software, and do so at your own responsibility.
 
 # Contents
