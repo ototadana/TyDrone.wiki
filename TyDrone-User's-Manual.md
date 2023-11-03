@@ -17,3 +17,11 @@ Follow these steps to start using the TyDrone application with your Tello drone:
 2. **Don the Headset:** Put on your Mixed Reality headset.
 3. **Connect to Tello via WiFi on the MR Device:** Open your MR device's WiFi settings and connect to your Tello drone's network.
 4. **Launch the TyDrone Application:** Navigate through the MR device's menu to find and start the TyDrone app.
+
+# 3. Calibration
+
+Accurate control of the Tello drone is achieved by aligning the virtual model with the drone's physical position:
+
+1. **Orientation Check:** Initially, observe both the physical Tello drone and its 3D model in the virtual environment to ensure they face the same direction.
+2. **Calibrate Start:** If the orientations do not match, tap the 'Calibrate' toggle button to begin the alignment process.
+3. **Calibrate Confirm:** Maneuver the virtual model to align with the Tello's actual orientation. Once aligned, tap the 'Calibrate' toggle button again to lock in the calibration.
