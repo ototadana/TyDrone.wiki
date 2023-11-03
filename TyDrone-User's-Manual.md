@@ -28,7 +28,7 @@ Accurate control of the Tello drone is achieved by aligning the virtual model wi
 3. **Calibrate Confirm:** Maneuver the virtual model to align with the Tello's actual orientation. Once aligned, tap the 'Calibrate' toggle button again to lock in the calibration.
 
 <details>
-<summary>calibration</summary>
-![calibration](https://github.com/ototadana/TyDrone/assets/4137885/dc3bce71-3efd-4393-bc39-9e2a3d1dab2d)
+<summary>View Calibration Procedure</summary>
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/dc3bce71-3efd-4393-bc39-9e2a3d1dab2d" alt="Calibration">
 </details>
 
