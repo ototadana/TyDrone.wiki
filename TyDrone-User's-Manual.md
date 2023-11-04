@@ -53,3 +53,23 @@ Accurate control of the Tello drone is achieved by aligning the virtual model wi
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/dc3bce71-3efd-4393-bc39-9e2a3d1dab2d" alt="Calibration">
 </details>
 
+# 4. Basic Operations
+### Takeoff and Landing
+To initiate takeoff, press the Takeoff button located on the right switch panel.
+
+<details>
+<summary>Takeoff Demonstration</summary>
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/681bb3f2-a9e7-4947-a255-961942cfca37" alt="Takeoff Demonstration">
+</details>
+
+
+### Movement
+Move the virtual space's 3D model to navigate the Tello drone in the real world. Releasing your hand from the 3D model will put the Tello into a hovering state.
+
+### Rotation
+Touching the ball near the 3D model will rotate the drone. Touching the ball on the right will rotate it clockwise, while touching the ball on the left will rotate it counterclockwise.
+
+
+
+
+
