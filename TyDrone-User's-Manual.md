@@ -1,5 +1,5 @@
 ### Important Notice: Disclaimer of Warranty
-This software is available for all users to freely utilize; however, there is no guarantee provided regarding its use. In the event that any inconvenience or damage arises from the use of this software—such as if a drone behaves unpredictably and causes damage, or if the drone itself malfunctions—the developers cannot be held responsible. Please acknowledge and accept these risks when using this software, and do so at your own responsibility.
+This software is provided "as is" for all users to freely utilize; however, there is no warranty of any kind regarding its use. In the event that any inconvenience or damage arises from the use of this software—such as unpredictable drone behavior causing damage, or if the drone itself malfunctions—the developers cannot be held liable. Users must acknowledge and accept these risks when using the software and do so at their own risk.
 
 ### Contents
 - [1. Initial Setup for Meta Quest](#1-initial-setup-for-meta-quest)
@@ -11,41 +11,40 @@ This software is available for all users to freely utilize; however, there is no
 - [7. Recording Your Flights](#7-recording-your-flights)
 
 # 1. Initial Setup for Meta Quest
-1. **Enabling Developer Mode on Meta Quest:** Ensure that Developer Mode is activated on your Meta Quest.
-2. **Downloading TyDrone APK:** Visit the [releases page](https://github.com/ototadana/TyDrone/releases) and download the latest APK file.
-3. **Installing TyDrone APK:** With your Meta Quest in Developer Mode, use the SideQuest application or ADB tools to install the downloaded APK.
+1. **Enable Developer Mode on Meta Quest:** Ensure that Developer Mode is activated on your Meta Quest.
+2. **Download the TyDrone APK:** Visit the [releases page](https://github.com/ototadana/TyDrone/releases) and download the latest APK file.
+3. **Install the TyDrone APK:** With your Meta Quest in Developer Mode, use the SideQuest application or ADB tools to install the downloaded APK.
 
 # 2. Launching the Application
-Follow these steps to start using the TyDrone application with your Tello drone:
+To use the TyDrone application with your Tello drone, follow these steps:
 
-1. **Power On Your Tello Drone:** Locate the power button on your Tello drone and turn it on.
-2. **Don the Headset:** Put on your Mixed Reality headset.
-3. **Connect to Tello via WiFi on the MR Device:** Open your MR device's WiFi settings and connect to your Tello drone's network.
-4. **Launch the TyDrone Application:** Navigate through the MR device's menu to find and start the TyDrone app.
-5. **Virtual Cockpit Displayed:** Upon launching, the TyDrone application will display a virtual cockpit.
+1. **Power On Your Tello Drone:** Find the power button on your Tello drone and turn it on.
+2. **Wear the Headset:** Put on your Mixed Reality headset.
+3. **Connect to Tello's WiFi on the MR Device:** Open the WiFi settings on your MR device and connect to your Tello drone's network.
+4. **Start the TyDrone Application:** Through the MR device's menu, locate and launch the TyDrone app.
+5. **Virtual Cockpit Display:** The TyDrone application will present a virtual cockpit upon starting.
 
 ![Virtual Cockpit](https://github.com/ototadana/TyDrone/assets/4137885/381d61e2-363f-4533-8049-1be5e1071612)
 
-The virtual cockpit in the TyDrone application is equipped with two switch panels, one on each side, and a 3D model for operating the actual Tello drone in the real world.
+The virtual cockpit in the TyDrone application features two switch panels, one on each side, and a 3D model for operating the actual Tello drone in the real world.
 
 ### Right Switch Panel
-![switch-board-right](https://github.com/ototadana/TyDrone/assets/4137885/887b383b-7253-4c5c-87b0-465e62255f71)
+![Right Switch Panel](https://github.com/ototadana/TyDrone/assets/4137885/887b383b-7253-4c5c-87b0-465e62255f71)
 
-- **Takeoff** and **Land** Buttons: To initiate takeoff or landing sequences.
-- **FPV** Switch: To engage the first-person view for immersive control.
-- **Monitor** Switch: This switch toggles the position of the display monitor showing the live video feed from the Tello drone.
-- **Calibrate** Switch: For adjusting the drone's orientation to match the virtual model.
-- Battery Indicator: To check the remaining battery life of the Tello drone.
+- **Takeoff** and **Land** Buttons: Use these to initiate takeoff or landing.
+- **FPV** Switch: Engage this for a first-person control view.
+- **Monitor** Switch: Toggle the live video feed display position from the Tello drone.
+- **Calibrate** Switch: Adjust the drone's orientation to match the virtual model.
+- **Battery Indicator:** Check the remaining battery life of the Tello drone.
 
 ### Left Switch Panel
-![switch-board-left](https://github.com/ototadana/TyDrone/assets/4137885/8e862ac7-efbd-44da-9d7b-7d545f9f42e2)
+![Left Switch Panel](https://github.com/ototadana/TyDrone/assets/4137885/8e862ac7-efbd-44da-9d7b-7d545f9f42e2)
 
 - **Fast** Switch: To enable quicker movements and responses from the drone.
 - **Simple** Switch: Engage this switch to streamline the virtual cockpit's display for a more simplified interface.
 - **Recording** Switch: To start and stop recording the footage captured by Tello’s onboard camera.
 
 # 3. Calibration
-
 Accurate control of the Tello drone is achieved by aligning the virtual model with the drone's physical position:
 
 1. **Orientation Check:** Initially, observe both the physical Tello drone and its 3D model in the virtual environment to ensure they face the same direction.
@@ -59,7 +58,7 @@ Accurate control of the Tello drone is achieved by aligning the virtual model wi
 
 # 4. Basic Operations
 ### Takeoff and Landing
-To initiate takeoff, press the Takeoff button located on the right switch panel.
+Press the Takeoff button on the right switch panel to initiate takeoff. To land the drone, press the Land button, and it will descend to the ground.
 
 <details>
 <summary>View Takeoff Demonstration</summary>
