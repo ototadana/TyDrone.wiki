@@ -4,7 +4,8 @@ This software is available for all users to freely utilize; however, there is no
 ### Contents
 - [1. Initial Setup for Meta Quest](#1-initial-setup-for-meta-quest)
 - [2. Launching the Application](#2-launching-the-application)
-- [3. Calibration](#3-Calibration)
+- [3. Calibration](#3-calibration)
+- [4. Basic Operations](#4-basic-operations)
 
 # 1. Initial Setup for Meta Quest
 1. **Enabling Developer Mode on Meta Quest:** Ensure that Developer Mode is activated on your Meta Quest.
