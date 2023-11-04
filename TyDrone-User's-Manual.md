@@ -7,6 +7,7 @@ This software is available for all users to freely utilize; however, there is no
 - [3. Calibration](#3-calibration)
 - [4. Basic Operations](#4-basic-operations)
 - [5. Calling the Virtual Cockpit to Your Position](#5-calling-the-virtual-cockpit-to-your-position)
+- [6. Engaging FPV Mode for an Immersive Experience](#6-engaging-fpv-mode-for-an-immersive-experience)
 
 # 1. Initial Setup for Meta Quest
 1. **Enabling Developer Mode on Meta Quest:** Ensure that Developer Mode is activated on your Meta Quest.
