@@ -82,7 +82,7 @@ Touching the ball near the 3D model will rotate the drone. Touching the ball on 
 </details>
 
 # 5. Calling the Virtual Cockpit to Your Position
-Easily bring the virtual cockpit to your immediate view by presenting your right palm towards your face, which prompts the 'Call Cockpit' switch to appear. With a simple tap, the cockpit relocates right before your eyes for effortless access.
+When you face the palm of your right hand towards your face, the Call Cockpit switch appears. Tapping this button makes the virtual cockpit appear right before your eyes.
 
 <details>
 <summary>View Call Cockpit Demonstration</summary>
