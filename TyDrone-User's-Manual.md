@@ -81,11 +81,15 @@ Touching the ball near the 3D model will rotate the drone. Touching the ball on 
 </details>
 
 # 5. Calling the Virtual Cockpit to Your Position
-
 Easily bring the virtual cockpit to your immediate view by presenting your right palm towards your face, which prompts the 'Call Cockpit' switch to appear. With a simple tap, the cockpit relocates right before your eyes for effortless access.
 
 <details>
 <summary>View Call Cockpit Demonstration</summary>
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/ff2f9b70-63ac-4251-9e1e-3000236f1817" alt="Call Cockpit Demonstration">
 </details>
+
+# 6. Engaging FPV Mode for an Immersive Experience
+Activate the First-Person View (FPV) by toggling the "FPV" switch located on the right-side switch panel. This enlarges the monitor displaying the live feed from Tello's camera, switching your control mode to a pilot's perspective. Unlike the standard operation mode where you pilot Tello by sight, FPV mode allows you to maneuver based on the drone's camera feed, offering a truly immersive flying experience.
+
+
 
