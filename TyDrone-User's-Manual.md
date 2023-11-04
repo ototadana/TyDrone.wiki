@@ -45,7 +45,7 @@ The virtual cockpit in the TyDrone application features two switch panels, one o
 - **Recording** Switch: To start and stop recording the footage captured by Tello’s onboard camera.
 
 # 3. Calibration
-Accurate control of the Tello drone is achieved by aligning the virtual model with the drone's physical position:
+Accurate control of the Tello drone is achieved by aligning the virtual model's orientation with the drone's physical orientation:
 
 1. **Orientation Check:** Initially, observe both the physical Tello drone and its 3D model in the virtual environment to ensure they face the same direction.
 2. **Calibrate Start:** If the orientations do not match, tap the 'Calibrate' switch to begin the alignment process.
