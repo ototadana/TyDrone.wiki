@@ -62,9 +62,13 @@ To initiate takeoff, press the Takeoff button located on the right switch panel.
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/681bb3f2-a9e7-4947-a255-961942cfca37" alt="Takeoff Demonstration">
 </details>
 
-
 ### Movement
 Move the virtual space's 3D model to navigate the Tello drone in the real world. Releasing your hand from the 3D model will put the Tello into a hovering state.
+
+<details>
+<summary>Movement  Demonstration</summary>
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/191d9618-0970-460a-ac35-3eaaf0d36c69" alt="Movement Demonstration">
+</details>
 
 ### Rotation
 Touching the ball near the 3D model will rotate the drone. Touching the ball on the right will rotate it clockwise, while touching the ball on the left will rotate it counterclockwise.
