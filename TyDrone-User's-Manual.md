@@ -75,10 +75,5 @@ Touching the ball near the 3D model will rotate the drone. Touching the ball on 
 
 <details>
 <summary>View Rotation Demonstration</summary>
-<img src="https://github.com/ototadana/TyDrone/assets/4137885/5c78ffad-79ad-4c70-881f-47b3026ec45e" alt="Rotation Demonstration">
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/403066f8-3110-4183-a1b5-6ecef75be7a8" alt="Rotation Demonstration">
 </details>
-
-
-
-
-
