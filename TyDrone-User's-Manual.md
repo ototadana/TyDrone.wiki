@@ -78,7 +78,7 @@ Touching the ball near the 3D model will rotate the drone. Touching the ball on 
 
 <details>
 <summary>View Rotation Demonstration</summary>
-<img src="https://github.com/ototadana/TyDrone/assets/4137885/403066f8-3110-4183-a1b5-6ecef75be7a8" alt="Rotation Demonstration">
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/e3c37e8b-7b9d-4be4-95c7-8915d0c3f5b3" alt="Rotation Demonstration">
 </details>
 
 # 5. Calling the Virtual Cockpit to Your Position
