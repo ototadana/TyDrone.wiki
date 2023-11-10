@@ -70,8 +70,10 @@ Move the virtual space's 3D model to navigate the Tello drone in the real world.
 
 <details>
 <summary>View Movement Demonstration</summary>
-<img src="https://github.com/ototadana/TyDrone/assets/4137885/f55f9b84-d5d8-498e-b755-65eac215b0ce" alt="Movement Demonstration">
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/f55f9b84-d5d8-498e-b755-65eac215b0ce" alt="Movement Demonstration 1">
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/793e449c-c45e-4d88-9edc-e9ea784df9e3" alt="Movement Demonstration 2">
 </details>
+
 
 ### Rotation
 Touching the ball near the 3D model will rotate the drone. Touching the ball on the right will rotate it clockwise, while touching the ball on the left will rotate it counterclockwise.
@@ -79,6 +81,7 @@ Touching the ball near the 3D model will rotate the drone. Touching the ball on 
 <details>
 <summary>View Rotation Demonstration</summary>
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/78266eae-dafc-4458-999d-902f05891344" alt="Rotation Demonstration">
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/61baed8b-25dc-4e0d-8280-793407b354b8" alt="Rotation Demonstration">
 </details>
 
 # 5. Calling the Virtual Cockpit to Your Position
