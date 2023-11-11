@@ -29,7 +29,7 @@ To use the TyDrone application with your Tello drone, follow these steps:
 The virtual cockpit in the TyDrone application features two switch panels, one on each side, and a 3D model for operating the actual Tello drone in the real world.
 
 ### Right Switch Panel
-![Right Switch Panel](https://github.com/ototadana/TyDrone/assets/4137885/887b383b-7253-4c5c-87b0-465e62255f71)
+![Right Switch Panel](https://github.com/ototadana/TyDrone/assets/4137885/fb977457-a55a-46fa-87e4-df84cafa491a)
 
 - **Takeoff** and **Land** Buttons: Use these to initiate takeoff or landing.
 - **FPV** Switch: Engage this for a first-person control view.
