@@ -68,8 +68,8 @@ Press the Takeoff button on the right switch panel to initiate takeoff. To land 
 ### Movement
 Move the virtual space's 3D model to navigate the Tello drone in the real world. Releasing your hand from the 3D model will put the Tello into a hovering state.
 
-<details>
-<summary>View Movement Demonstration</summary>
+<details open>
+<summary>Hide Movement Demonstration</summary>
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/f55f9b84-d5d8-498e-b755-65eac215b0ce" alt="Movement Demonstration 1">
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/793e449c-c45e-4d88-9edc-e9ea784df9e3" alt="Movement Demonstration 2">
 </details>
@@ -78,8 +78,8 @@ Move the virtual space's 3D model to navigate the Tello drone in the real world.
 ### Rotation
 Touching the ball near the 3D model will rotate the drone. Touching the ball on the right will rotate it clockwise, while touching the ball on the left will rotate it counterclockwise.
 
-<details>
-<summary>View Rotation Demonstration</summary>
+<details open>
+<summary>Hide Rotation Demonstration</summary>
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/78266eae-dafc-4458-999d-902f05891344" alt="Rotation Demonstration">
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/61baed8b-25dc-4e0d-8280-793407b354b8" alt="Rotation Demonstration">
 </details>
@@ -95,8 +95,8 @@ When you face the palm of your right hand towards your face, the Call Cockpit sw
 # 6. Engaging FPV Mode for an Immersive Experience
 Activate the First-Person View (FPV) by toggling the "FPV" switch located on the right-side switch panel. This enlarges the monitor displaying the live feed from Tello's camera, switching your control mode to a pilot's perspective. Unlike the standard operation mode where you pilot Tello by sight, FPV mode allows you to maneuver based on the drone's camera feed, offering a truly immersive flying experience.
 
-<details>
-<summary>View FPV Demonstration</summary>
+<details open>
+<summary>Hide FPV Demonstration</summary>
 <img src="https://github.com/ototadana/TyDrone/assets/4137885/6c24e8d0-e80b-4cff-82f6-6bef8d860fd9" alt="FPV  Demonstration">
 </details>
 
