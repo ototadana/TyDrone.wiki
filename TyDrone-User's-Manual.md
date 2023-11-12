@@ -95,5 +95,10 @@ When you face the palm of your right hand towards your face, the Call Cockpit sw
 # 6. Engaging FPV Mode for an Immersive Experience
 Activate the First-Person View (FPV) by toggling the "FPV" switch located on the right-side switch panel. This enlarges the monitor displaying the live feed from Tello's camera, switching your control mode to a pilot's perspective. Unlike the standard operation mode where you pilot Tello by sight, FPV mode allows you to maneuver based on the drone's camera feed, offering a truly immersive flying experience.
 
+<details>
+<summary>View FPV Demonstration</summary>
+<img src="https://github.com/ototadana/TyDrone/assets/4137885/6c24e8d0-e80b-4cff-82f6-6bef8d860fd9" alt="FPV  Demonstration">
+</details>
+
 # 7. Recording Your Flights
 Engage the "Recording" switch to initiate video capture from Tello. When turned on, it begins recording the live feed. To save the footage, simply switch "Recording" off, and the video will be stored in the Download folder as an MP4 file. Remember to turn the switch off before exiting the application to ensure your video is saved correctly.
